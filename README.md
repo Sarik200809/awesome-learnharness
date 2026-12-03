@@ -28,6 +28,8 @@ The unofficial awesome-learnharness repository. Contains community-made plugins 
 | [roadmap-learnharness](https://github.com/Doshhhh/roadmap-learnharness) (beta) | [Doshhhh](https://github.com/Doshhhh) | learning roadmaps drawn like roadmap.sh, built by an Architect agent from a real book or course; every node opens Teaching and Practice sessions that report progress back. Fork of Learning Paths | n.a. |
 | [statistics-learnharness](https://github.com/Doshhhh/statistics-learnharness) (beta) | [Doshhhh](https://github.com/Doshhhh) | learning statistics by topic: a GitHub-style calendar, focused time, answers and weak spots; topics come from your roadmaps and from AI suggestions you confirm | n.a. |
 | [paste-images-learnharness](https://github.com/Doshhhh/paste-images-learnharness) (beta) | [Doshhhh](https://github.com/Doshhhh) | paste screenshots (Ctrl+V) or drop images into any session field; they are sent to the model with your message | n.a. |
+| [teto-study-buddy](https://github.com/bozolookingnice/teto-study-buddy)                       | [bozolookingnice]([bozolookingnice](https://github.com/bozolookingnice)) | Kasane Teto study companion that reads lessons and questions aloud in her voice with a lip-synced 3D model highlights each sentence, and tracks reading XP and streaks                                                                                | [original message(https://discord.com/channels/1564700211660722243/1577929040851898438)                                                                                              |
+
 
 # Themes
 
